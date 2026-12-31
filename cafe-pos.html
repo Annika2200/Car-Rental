@@ -1,13 +1,13 @@
 <!DOCTYPE html>
-<html lang="de">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#1c1917">
 <meta name="mobile-web-app-capable" content="yes">
-<title>Café-Kasse</title>
+<title>Café POS</title>
 <!-- Tailwind CSS v3, fertig kompiliert und eingebettet: die App braucht kein Internet. -->
-<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.btn{display:inline-flex;min-height:3rem;touch-action:manipulation;align-items:center;justify-content:center;border-radius:.5rem;padding-left:1rem;padding-right:1rem;font-weight:600}.btn:focus-visible{outline-style:solid;outline-width:4px;outline-offset:2px;outline-color:#0284c7}.btn:active{--tw-brightness:brightness(.9);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.btn:disabled{opacity:.4}.btn-light{border-width:1px;--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.btn-go{background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.btn-bad,.btn-go{--tw-bg-opacity:1;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.btn-bad{background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.tab{min-height:3rem;touch-action:manipulation;border-radius:.5rem;padding-left:1rem;padding-right:1rem;font-size:1.125rem;line-height:1.75rem;font-weight:600;--tw-text-opacity:1;color:rgb(214 211 209/var(--tw-text-opacity,1))}.tab[aria-current=page]{--tw-bg-opacity:1;--tw-text-opacity:1;color:rgb(28 25 23/var(--tw-text-opacity,1))}.field,.tab[aria-current=page]{background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.field{min-height:3rem;width:100%;border-radius:.5rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(168 162 158/var(--tw-border-opacity,1));--tw-bg-opacity:1;padding:.5rem .75rem;font-size:1.125rem;line-height:1.75rem}.field::-moz-placeholder{--tw-text-opacity:1;color:rgb(120 113 108/var(--tw-text-opacity,1))}.field::placeholder{--tw-text-opacity:1;color:rgb(120 113 108/var(--tw-text-opacity,1))}.card{border-radius:.5rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.right-2{right:.5rem}.top-2{top:.5rem}.z-20{z-index:20}.z-30{z-index:30}.col-span-2{grid-column:span 2/span 2}.col-span-4{grid-column:span 4/span 4}.col-span-full{grid-column:1/-1}.row-span-2{grid-row:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.my-4{margin-top:1rem;margin-bottom:1rem}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.ml-1{margin-left:.25rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-3{height:.75rem}.h-4{height:1rem}.h-dvh{height:100dvh}.h-screen{height:100vh}.max-h-\[50vh\]{max-height:50vh}.max-h-full{max-height:100%}.min-h-0{min-height:0}.min-h-14{min-height:3.5rem}.min-h-16{min-height:4rem}.min-h-24{min-height:6rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-24{width:6rem}.w-3{width:.75rem}.w-8{width:2rem}.w-auto{width:auto}.w-full{width:100%}.min-w-0{min-width:0}.min-w-52{min-width:13rem}.min-w-8{min-width:2rem}.max-w-48{max-width:12rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-\[90vw\]{max-width:90vw}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.touch-manipulation{touch-action:manipulation}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.select-text{-webkit-user-select:text;-moz-user-select:text;user-select:text}.resize-none{resize:none}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid-cols-\[minmax\(0\2c 11rem\)_1fr_3\.5rem_7rem\]{grid-template-columns:minmax(0,11rem) 1fr 3.5rem 7rem}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.items-baseline{align-items:baseline}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-stone-200>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(231 229 228/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.break-words{overflow-wrap:break-word}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-r{border-top-right-radius:.25rem;border-bottom-right-radius:.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-dashed{border-style:dashed}.border-amber-600{--tw-border-opacity:1;border-color:rgb(217 119 6/var(--tw-border-opacity,1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228/var(--tw-border-opacity,1))}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1))}.border-stone-500{--tw-border-opacity:1;border-color:rgb(120 113 108/var(--tw-border-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-black\/50{background-color:rgba(0,0,0,.5)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244/var(--tw-bg-opacity,1))}.bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228/var(--tw-bg-opacity,1))}.bg-stone-900{--tw-bg-opacity:1;background-color:rgb(28 25 23/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:.25rem}.pr-8{padding-right:2rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-semibold{font-weight:600}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-tight{line-height:1.25}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-stone-300{--tw-text-opacity:1;color:rgb(214 211 209/var(--tw-text-opacity,1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78/var(--tw-text-opacity,1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60/var(--tw-text-opacity,1))}.text-stone-900{--tw-text-opacity:1;color:rgb(28 25 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-stone-900{--tw-ring-opacity:1;--tw-ring-color:rgb(28 25 23/var(--tw-ring-opacity,1))}.ring-offset-2{--tw-ring-offset-width:2px}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.first\:mt-0:first-child{margin-top:0}.active\:bg-stone-200:active{--tw-bg-opacity:1;background-color:rgb(231 229 228/var(--tw-bg-opacity,1))}@media (min-width:640px){.sm\:block{display:block}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:768px){.md\:max-h-none{max-height:none}.md\:w-\[22rem\]{width:22rem}.md\:flex-1{flex:1 1 0%}.md\:shrink{flex-shrink:1}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:overflow-hidden{overflow:hidden}.md\:overflow-y-auto{overflow-y:auto}}@media (min-width:1024px){.lg\:block{display:block}.lg\:w-96{width:24rem}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:grid-cols-\[1fr_22rem\]{grid-template-columns:1fr 22rem}}@media (min-width:1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
+<style>*,:after,:before{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgba(59,130,246,.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/*! tailwindcss v3.4.19 | MIT License | https://tailwindcss.com*/*,:after,:before{box-sizing:border-box;border:0 solid #e5e7eb}:after,:before{--tw-content:""}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;-o-tab-size:4;tab-size:4;font-family:ui-sans-serif,system-ui,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,Liberation Mono,Courier New,monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0}fieldset,legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::-moz-placeholder,textarea::-moz-placeholder{opacity:1;color:#9ca3af}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.btn{display:inline-flex;min-height:3rem;touch-action:manipulation;align-items:center;justify-content:center;border-radius:.5rem;padding-left:1rem;padding-right:1rem;font-weight:600}.btn:focus-visible{outline-style:solid;outline-width:4px;outline-offset:2px;outline-color:#0284c7}.btn:active{--tw-brightness:brightness(.9);filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.btn:disabled{opacity:.4}.btn-light{border-width:1px;--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.btn-go{background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.btn-bad,.btn-go{--tw-bg-opacity:1;--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.btn-bad{background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.tab{min-height:3rem;touch-action:manipulation;border-radius:.5rem;padding-left:1rem;padding-right:1rem;font-size:1.125rem;line-height:1.75rem;font-weight:600;--tw-text-opacity:1;color:rgb(214 211 209/var(--tw-text-opacity,1))}.tab[aria-current=page]{--tw-bg-opacity:1;--tw-text-opacity:1;color:rgb(28 25 23/var(--tw-text-opacity,1))}.field,.tab[aria-current=page]{background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.field{min-height:3rem;width:100%;border-radius:.5rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(168 162 158/var(--tw-border-opacity,1));--tw-bg-opacity:1;padding:.5rem .75rem;font-size:1.125rem;line-height:1.75rem}.field::-moz-placeholder{--tw-text-opacity:1;color:rgb(120 113 108/var(--tw-text-opacity,1))}.field::placeholder{--tw-text-opacity:1;color:rgb(120 113 108/var(--tw-text-opacity,1))}.ar{display:block;text-align:left;font-size:max(.78em,12px);font-weight:400;line-height:1.375;opacity:.8}.btn .ar,.tab .ar,.txt-c .ar{text-align:center}.btn,.tab{padding-top:.375rem;padding-bottom:.375rem;line-height:1.25}.card{border-radius:.5rem;border-width:1px;--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1));--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1));padding:1rem}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border-width:0}.pointer-events-none{pointer-events:none}.visible{visibility:visible}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.inset-0{inset:0}.right-2{right:.5rem}.top-2{top:.5rem}.z-20{z-index:20}.z-30{z-index:30}.col-span-2{grid-column:span 2/span 2}.col-span-4{grid-column:span 4/span 4}.col-span-full{grid-column:1/-1}.row-span-2{grid-row:span 2/span 2}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:.25rem}.mb-2{margin-bottom:.5rem}.mb-3{margin-bottom:.75rem}.mb-4{margin-bottom:1rem}.ml-1{margin-left:.25rem}.mt-1{margin-top:.25rem}.mt-3{margin-top:.75rem}.mt-4{margin-top:1rem}.mt-5{margin-top:1.25rem}.block{display:block}.flex{display:flex}.table{display:table}.grid{display:grid}.hidden{display:none}.h-3{height:.75rem}.h-4{height:1rem}.h-dvh{height:100dvh}.h-screen{height:100vh}.max-h-\[50vh\]{max-height:50vh}.max-h-full{max-height:100%}.min-h-0{min-height:0}.min-h-14{min-height:3.5rem}.min-h-16{min-height:4rem}.min-h-24{min-height:6rem}.w-12{width:3rem}.w-14{width:3.5rem}.w-24{width:6rem}.w-3{width:.75rem}.w-8{width:2rem}.w-auto{width:auto}.w-full{width:100%}.min-w-0{min-width:0}.min-w-52{min-width:13rem}.min-w-8{min-width:2rem}.max-w-48{max-width:12rem}.max-w-5xl{max-width:64rem}.max-w-6xl{max-width:72rem}.max-w-\[90vw\]{max-width:90vw}.max-w-full{max-width:100%}.max-w-lg{max-width:32rem}.flex-1{flex:1 1 0%}.shrink-0{flex-shrink:0}.touch-manipulation{touch-action:manipulation}.select-none{-webkit-user-select:none;-moz-user-select:none;user-select:none}.select-text{-webkit-user-select:text;-moz-user-select:text;user-select:text}.resize-none{resize:none}.grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.grid-cols-\[minmax\(0\2c 11rem\)_1fr_3\.5rem_7rem\]{grid-template-columns:minmax(0,11rem) 1fr 3.5rem 7rem}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-start{align-items:flex-start}.items-center{align-items:center}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:.25rem}.gap-2{gap:.5rem}.gap-3{gap:.75rem}.gap-4{gap:1rem}.space-y-2>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.5rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.5rem*var(--tw-space-y-reverse))}.space-y-3>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(.75rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(.75rem*var(--tw-space-y-reverse))}.space-y-4>:not([hidden])~:not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem*(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem*var(--tw-space-y-reverse))}.divide-y>:not([hidden])~:not([hidden]){--tw-divide-y-reverse:0;border-top-width:calc(1px*(1 - var(--tw-divide-y-reverse)));border-bottom-width:calc(1px*var(--tw-divide-y-reverse))}.divide-stone-200>:not([hidden])~:not([hidden]){--tw-divide-opacity:1;border-color:rgb(231 229 228/var(--tw-divide-opacity,1))}.overflow-hidden{overflow:hidden}.overflow-y-auto{overflow-y:auto}.truncate{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.break-words{overflow-wrap:break-word}.rounded{border-radius:.25rem}.rounded-full{border-radius:9999px}.rounded-lg{border-radius:.5rem}.rounded-sm{border-radius:.125rem}.rounded-xl{border-radius:.75rem}.rounded-r{border-top-right-radius:.25rem;border-bottom-right-radius:.25rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-l{border-left-width:1px}.border-t{border-top-width:1px}.border-t-4{border-top-width:4px}.border-dashed{border-style:dashed}.border-amber-600{--tw-border-opacity:1;border-color:rgb(217 119 6/var(--tw-border-opacity,1))}.border-stone-200{--tw-border-opacity:1;border-color:rgb(231 229 228/var(--tw-border-opacity,1))}.border-stone-300{--tw-border-opacity:1;border-color:rgb(214 211 209/var(--tw-border-opacity,1))}.border-stone-500{--tw-border-opacity:1;border-color:rgb(120 113 108/var(--tw-border-opacity,1))}.bg-amber-50{--tw-bg-opacity:1;background-color:rgb(255 251 235/var(--tw-bg-opacity,1))}.bg-black\/50{background-color:rgba(0,0,0,.5)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87/var(--tw-bg-opacity,1))}.bg-red-700{--tw-bg-opacity:1;background-color:rgb(185 28 28/var(--tw-bg-opacity,1))}.bg-stone-100{--tw-bg-opacity:1;background-color:rgb(245 245 244/var(--tw-bg-opacity,1))}.bg-stone-200{--tw-bg-opacity:1;background-color:rgb(231 229 228/var(--tw-bg-opacity,1))}.bg-stone-900{--tw-bg-opacity:1;background-color:rgb(28 25 23/var(--tw-bg-opacity,1))}.bg-white{--tw-bg-opacity:1;background-color:rgb(255 255 255/var(--tw-bg-opacity,1))}.p-3{padding:.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.p-6{padding:1.5rem}.p-8{padding:2rem}.px-2{padding-left:.5rem;padding-right:.5rem}.px-3{padding-left:.75rem;padding-right:.75rem}.px-4{padding-left:1rem;padding-right:1rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-0\.5{padding-top:.125rem;padding-bottom:.125rem}.py-1{padding-top:.25rem;padding-bottom:.25rem}.py-1\.5{padding-top:.375rem;padding-bottom:.375rem}.py-2{padding-top:.5rem;padding-bottom:.5rem}.py-6{padding-top:1.5rem;padding-bottom:1.5rem}.pb-1{padding-bottom:.25rem}.pr-8{padding-right:2rem}.pt-3{padding-top:.75rem}.text-left{text-align:left}.text-center{text-align:center}.text-right{text-align:right}.text-2xl{font-size:1.5rem;line-height:2rem}.text-3xl{font-size:1.875rem;line-height:2.25rem}.text-5xl{font-size:3rem;line-height:1}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-bold{font-weight:700}.font-normal{font-weight:400}.font-semibold{font-weight:600}.tabular-nums{--tw-numeric-spacing:tabular-nums;font-variant-numeric:var(--tw-ordinal) var(--tw-slashed-zero) var(--tw-numeric-figure) var(--tw-numeric-spacing) var(--tw-numeric-fraction)}.leading-tight{line-height:1.25}.text-amber-900{--tw-text-opacity:1;color:rgb(120 53 15/var(--tw-text-opacity,1))}.text-red-700{--tw-text-opacity:1;color:rgb(185 28 28/var(--tw-text-opacity,1))}.text-stone-300{--tw-text-opacity:1;color:rgb(214 211 209/var(--tw-text-opacity,1))}.text-stone-600{--tw-text-opacity:1;color:rgb(87 83 78/var(--tw-text-opacity,1))}.text-stone-700{--tw-text-opacity:1;color:rgb(68 64 60/var(--tw-text-opacity,1))}.text-stone-900{--tw-text-opacity:1;color:rgb(28 25 23/var(--tw-text-opacity,1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255/var(--tw-text-opacity,1))}.line-through{text-decoration-line:line-through}.antialiased{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}.shadow-lg{--tw-shadow:0 10px 15px -3px rgba(0,0,0,.1),0 4px 6px -4px rgba(0,0,0,.1);--tw-shadow-colored:0 10px 15px -3px var(--tw-shadow-color),0 4px 6px -4px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow,0 0 #0000),var(--tw-ring-shadow,0 0 #0000),var(--tw-shadow)}.ring-4{--tw-ring-offset-shadow:var(--tw-ring-inset) 0 0 0 var(--tw-ring-offset-width) var(--tw-ring-offset-color);--tw-ring-shadow:var(--tw-ring-inset) 0 0 0 calc(4px + var(--tw-ring-offset-width)) var(--tw-ring-color);box-shadow:var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow,0 0 #0000)}.ring-stone-900{--tw-ring-opacity:1;--tw-ring-color:rgb(28 25 23/var(--tw-ring-opacity,1))}.ring-offset-2{--tw-ring-offset-width:2px}.filter{filter:var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow)}.first\:mt-0:first-child{margin-top:0}.active\:bg-stone-200:active{--tw-bg-opacity:1;background-color:rgb(231 229 228/var(--tw-bg-opacity,1))}@media (min-width:640px){.sm\:block{display:block}.sm\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (min-width:768px){.md\:max-h-none{max-height:none}.md\:w-\[22rem\]{width:22rem}.md\:flex-1{flex:1 1 0%}.md\:shrink{flex-shrink:1}.md\:grid-cols-2{grid-template-columns:repeat(2,minmax(0,1fr))}.md\:flex-row{flex-direction:row}.md\:overflow-hidden{overflow:hidden}.md\:overflow-y-auto{overflow-y:auto}}@media (min-width:1024px){.lg\:block{display:block}.lg\:w-96{width:24rem}.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}.lg\:grid-cols-\[1fr_22rem\]{grid-template-columns:1fr 22rem}}@media (min-width:1280px){.xl\:grid-cols-4{grid-template-columns:repeat(4,minmax(0,1fr))}}</style>
 <style>
 #printArea{display:none}
 @media print{
@@ -24,10 +24,10 @@
 <header class="flex shrink-0 items-center gap-3 bg-stone-900 px-3 text-white">
   <div id="shopName" class="hidden max-w-48 truncate text-lg font-bold lg:block"></div>
   <nav class="flex flex-1 gap-1 py-2" id="tabs">
-    <button data-act="tab" data-tab="kasse" class="tab">Kasse</button>
-    <button data-act="tab" data-tab="verlauf" class="tab">Verlauf</button>
-    <button data-act="tab" data-tab="umsatz" class="tab">Umsatz</button>
-    <button data-act="tab" data-tab="produkte" class="tab">Produkte</button>
+    <button data-act="tab" data-tab="kasse" class="tab"><span data-t="Checkout"></span></button>
+    <button data-act="tab" data-tab="verlauf" class="tab"><span data-t="History"></span></button>
+    <button data-act="tab" data-tab="umsatz" class="tab"><span data-t="Sales"></span></button>
+    <button data-act="tab" data-tab="produkte" class="tab"><span data-t="Products"></span></button>
   </nav>
   <div id="clock" class="hidden text-lg tabular-nums text-stone-300 sm:block"></div>
 </header>
@@ -42,15 +42,15 @@
   <aside class="flex shrink-0 flex-col border-l border-stone-300 bg-white md:w-[22rem] lg:w-96">
     <div class="flex shrink-0 gap-2 border-b border-stone-200 p-3">
       <button data-act="pickTable" id="tableBtn" class="btn min-h-14 flex-1 text-xl"></button>
-      <button data-act="clearCart" class="btn btn-light min-h-14 px-4">Leeren</button>
+      <button data-act="clearCart" class="btn btn-light min-h-14 px-4"><span data-t="Clear"></span></button>
     </div>
     <div id="cart" class="min-h-24 flex-1 divide-y divide-stone-200 px-3 md:overflow-y-auto"></div>
     <div class="shrink-0 space-y-2 border-t border-stone-200 p-3">
-      <label class="sr-only" for="note">Sonderwünsche</label>
-      <textarea id="note" rows="2" maxlength="300" placeholder="Sonderwünsche, z. B. Latte ohne Zucker" class="field resize-none select-text"></textarea>
+      <label class="sr-only" for="note">Special requests</label>
+      <textarea id="note" rows="2" maxlength="300" dir="auto" placeholder="Special requests&#10;طلبات خاصة" class="field resize-none select-text"></textarea>
       <div class="grid grid-cols-2 gap-2" id="pay"></div>
-      <div class="flex items-baseline justify-between"><span class="text-stone-600">Summe</span><span id="total" class="text-3xl font-bold tabular-nums"></span></div>
-      <button data-act="book" id="bookBtn" class="btn btn-go min-h-16 w-full text-lg">Buchen &amp; Küchenbon drucken</button>
+      <div class="flex items-center justify-between"><span class="text-stone-600"><span data-t="Total"></span></span><span id="total" class="text-3xl font-bold tabular-nums"></span></div>
+      <button data-act="book" id="bookBtn" class="btn btn-go min-h-16 w-full text-lg"><span data-t="Book &amp; print kitchen order"></span></button>
     </div>
   </aside>
 </main>
@@ -62,14 +62,14 @@
 <main id="v-umsatz" class="view hidden min-h-0 flex-1 overflow-y-auto p-4">
   <div class="mx-auto max-w-5xl space-y-4">
     <div class="flex flex-wrap items-center gap-2">
-      <button data-act="dayStep" data-n="-1" class="btn btn-light w-14" aria-label="Vorheriger Tag">◀</button>
-      <input type="date" id="day" aria-label="Tag" class="field w-auto">
-      <button data-act="dayStep" data-n="1" class="btn btn-light w-14" aria-label="Nächster Tag">▶</button>
-      <button data-act="today" class="btn btn-light">Heute</button>
+      <button data-act="dayStep" data-n="-1" class="btn btn-light w-14" aria-label="Previous day">◀</button>
+      <input type="date" id="day" aria-label="Day" class="field w-auto">
+      <button data-act="dayStep" data-n="1" class="btn btn-light w-14" aria-label="Next day">▶</button>
+      <button data-act="today" class="btn btn-light"><span data-t="Today"></span></button>
       <span class="flex-1"></span>
-      <button data-act="csvDay" class="btn btn-light">CSV: dieser Tag</button>
-      <button data-act="csvAll" class="btn btn-light">CSV: alle Tage</button>
-      <button data-act="printDay" class="btn btn-go">Tagesabschluss drucken</button>
+      <button data-act="csvDay" class="btn btn-light"><span data-t="CSV: this day"></span></button>
+      <button data-act="csvAll" class="btn btn-light"><span data-t="CSV: all days"></span></button>
+      <button data-act="printDay" class="btn btn-go"><span data-t="Print daily report"></span></button>
     </div>
     <div id="dash"></div>
   </div>
@@ -79,21 +79,21 @@
 <main id="v-produkte" class="view hidden min-h-0 flex-1 overflow-y-auto p-4">
   <div class="mx-auto grid max-w-6xl items-start gap-4 lg:grid-cols-[1fr_22rem]">
     <section class="card">
-      <div class="mb-2 flex items-center justify-between"><h2 class="text-xl font-bold">Produkte</h2><button data-act="editProduct" class="btn btn-go">Neues Produkt</button></div>
+      <div class="mb-2 flex items-center justify-between"><h2 class="text-xl font-bold"><span data-t="Products"></span></h2><button data-act="editProduct" class="btn btn-go"><span data-t="New product"></span></button></div>
       <div id="products"></div>
     </section>
     <section class="card space-y-3">
-      <h2 class="text-xl font-bold">Einstellungen</h2>
+      <h2 class="text-xl font-bold"><span data-t="Settings"></span></h2>
       <div id="settings" class="space-y-3"></div>
-      <button data-act="testPrint" class="btn btn-light w-full">Testbon drucken</button>
-      <h3 class="border-t border-stone-200 pt-3 text-lg font-bold">Datensicherung</h3>
-      <p class="text-sm text-stone-600">Alle Daten liegen nur in diesem Browser. Sichere sie regelmäßig als Datei, denn „Browserdaten löschen“ entfernt sie.</p>
+      <button data-act="testPrint" class="btn btn-light w-full"><span data-t="Print test order"></span></button>
+      <h3 class="border-t border-stone-200 pt-3 text-lg font-bold"><span data-t="Backup"></span></h3>
+      <p class="text-sm text-stone-600">All data is stored only in this browser. Back it up to a file regularly: clearing browser data deletes it.</p><p class="text-sm text-stone-600" lang="ar" dir="rtl">كل البيانات محفوظة في هذا المتصفح فقط. احفظ نسخة احتياطية بانتظام، لأن مسح بيانات المتصفح يحذفها.</p>
       <div class="grid grid-cols-2 gap-2">
-        <button data-act="backup" class="btn btn-light">Sichern</button>
-        <button data-act="restore" class="btn btn-light">Einspielen</button>
+        <button data-act="backup" class="btn btn-light"><span data-t="Back up"></span></button>
+        <button data-act="restore" class="btn btn-light"><span data-t="Restore"></span></button>
       </div>
       <p id="usage" class="text-sm text-stone-600"></p>
-      <button data-act="purge" class="btn btn-light w-full">Bestellungen älter als 90 Tage löschen</button>
+      <button data-act="purge" class="btn btn-light w-full"><span data-t="Delete orders older than 90 days"></span></button>
       <input type="file" id="file" accept=".json,application/json" class="hidden">
     </section>
   </div>
@@ -110,25 +110,55 @@ const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const r2 = n => Math.round((n + Number.EPSILON) * 100) / 100;
 const p2 = n => String(n).padStart(2, '0');
-const num = n => n.toLocaleString('de-DE', {minimumFractionDigits: 2, maximumFractionDigits: 2});
-const egp = n => (Number.isInteger(n) ? n.toLocaleString('de-DE') : num(n)) + ' EGP';
+const num = n => n.toLocaleString('en-US', {minimumFractionDigits: 2, maximumFractionDigits: 2});
+const egp = n => (Number.isInteger(n) ? n.toLocaleString('en-US') : num(n)) + ' EGP';
 const ymd = d => `${d.getFullYear()}-${p2(d.getMonth() + 1)}-${p2(d.getDate())}`;
-const fDate = ts => { const d = new Date(ts); return `${p2(d.getDate())}.${p2(d.getMonth() + 1)}.${d.getFullYear()}`; };
+const fDate = ts => { const d = new Date(ts); return `${p2(d.getDate())}/${p2(d.getMonth() + 1)}/${d.getFullYear()}`; };
 const fTime = ts => { const d = new Date(ts); return `${p2(d.getHours())}:${p2(d.getMinutes())}`; };
 const keyToDate = k => { const [y, m, d] = k.split('-').map(Number); return new Date(y, m - 1, d, 12); };
 const bonNo = n => '#' + String(n).padStart(4, '0');
 const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
-const tableName = t => t === 'takeaway' ? 'Takeaway' : 'Tisch ' + t;
+const tableName = t => t === 'takeaway' ? 'Takeaway' : 'Table ' + t;
+const tableAr = t => t === 'takeaway' ? 'تيك أواي' : 'طاولة ' + t;
+const noAr = n => 'رقم ' + String(n).padStart(4, '0');
+
+/* ---------- Texte: Englisch groß, Arabisch klein darunter ---------- */
+const AR = {
+  'Checkout': 'الكاشير', 'History': 'الطلبات السابقة', 'Sales': 'المبيعات', 'Products': 'المنتجات', 'Clear': 'مسح', 'Total': 'الإجمالي',
+  'Book & print kitchen order': 'تسجيل وطباعة طلب المطبخ', 'Today': 'اليوم', 'CSV: this day': 'تصدير هذا اليوم', 'CSV: all days': 'تصدير كل الأيام',
+  'Print daily report': 'طباعة تقرير اليوم', 'New product': 'منتج جديد', 'Print test order': 'طباعة تجريبية', 'Back up': 'نسخ احتياطي', 'Restore': 'استعادة',
+  'Delete orders older than 90 days': 'حذف الطلبات الأقدم من 90 يومًا', 'Settings': 'الإعدادات', 'Backup': 'النسخ الاحتياطي',
+  'All': 'الكل', 'Choose table': 'اختر الطاولة', 'Which table is this order for?': 'لأي طاولة هذا الطلب؟', 'Takeaway': 'تيك أواي', 'Cancel': 'إلغاء', 'Close': 'إغلاق',
+  'Cash': 'نقدًا', 'Card': 'بطاقة', 'View': 'عرض', 'Print': 'طباعة', 'Void': 'إلغاء الطلب', 'Voided': 'ملغي', 'Show older': 'عرض الأقدم',
+  'Void & notify kitchen': 'إلغاء الطلب وإبلاغ المطبخ', 'Void only': 'إلغاء الطلب فقط',
+  'Sales today': 'مبيعات اليوم', 'Sales this day': 'مبيعات هذا اليوم', 'Orders': 'عدد الطلبات', 'Best sellers': 'الأكثر مبيعًا',
+  'Edit': 'تعديل', 'Edit product': 'تعديل المنتج', 'Save': 'حفظ', 'Delete': 'حذف', 'Delete permanently': 'حذف نهائي', 'Replace': 'استبدال',
+  'Name (English)': 'الاسم بالإنجليزية', 'Name (Arabic)': 'الاسم بالعربية', 'Category (English)': 'الفئة بالإنجليزية', 'Category (Arabic)': 'الفئة بالعربية', 'Price in EGP': 'السعر بالجنيه',
+  'Name on the order slip': 'الاسم على الإيصال', 'Number of tables': 'عدد الطاولات', 'Paper width': 'عرض الورق', 'Print via': 'الطباعة عبر', 'Print style (RawBT)': 'نوع الطباعة',
+  'Cut paper (RawBT)': 'قص الورق', 'New day starts at': 'بداية اليوم الجديد', 'CSV format': 'تنسيق ملف CSV'
+};
+const bi = (en, ar = AR[en]) => `<span class="block">${esc(en)}${ar ? `<span class="ar" lang="ar" dir="rtl">${esc(ar)}</span>` : ''}</span>`;
+const para = (en, ar) => `<p class="mt-4 text-stone-700">${esc(en)}</p><p class="mb-4 mt-1 text-stone-700" lang="ar" dir="rtl">${esc(ar)}</p>`;
 const sumOf = items => r2(items.reduce((s, i) => s + i.price * i.qty, 0));
 
 /* ---------- Daten (localStorage) ---------- */
 const PRE = 'cafepos.';
-const DEF_SET = {shop: 'Cafe Bistro', width: 58, mode: 'auto', channel: 'auto', cut: true, tables: 12, dayCut: 0};
+const DEF_SET = {shop: 'Cafe Bistro', width: 58, mode: 'auto', channel: 'auto', cut: true, tables: 12, dayCut: 0, csv: 'de'};
 const DEF_PRODUCTS = [
-  ['Espresso','Kaffee',45],['Doppelter Espresso','Kaffee',60],['Cappuccino','Kaffee',75],['Latte Macchiato','Kaffee',85],['Flat White','Kaffee',80],['Türkischer Kaffee','Kaffee',40],
-  ['Wasser 0,5 l','Kaltgetränke',15],['Cola','Kaltgetränke',35],['Eiskaffee','Kaltgetränke',95],['Zitrone-Minze','Kaltgetränke',65],['Mangosaft','Kaltgetränke',70],
-  ['Croissant','Snacks',55],['Club Sandwich','Snacks',145],['Toast mit Käse','Snacks',85],['Pommes','Snacks',60],['Brownie','Snacks',75]
-].map(([name, cat, price], i) => ({id: 'p' + i, name, cat, price}));
+  ['Espresso','إسبريسو','Coffee',45],['Double Espresso','دبل إسبريسو','Coffee',60],['Cappuccino','كابتشينو','Coffee',75],['Latte Macchiato','لاتيه ماكياتو','Coffee',85],['Flat White','فلات وايت','Coffee',80],['Turkish Coffee','قهوة تركي','Coffee',40],
+  ['Water 0.5 l','مياه نصف لتر','Cold Drinks',15],['Cola','كولا','Cold Drinks',35],['Iced Coffee','قهوة مثلجة','Cold Drinks',95],['Lemon Mint','ليمون بالنعناع','Cold Drinks',65],['Mango Juice','عصير مانجو','Cold Drinks',70],
+  ['Croissant','كرواسون','Snacks',55],['Club Sandwich','كلوب ساندويتش','Snacks',145],['Cheese Toast','توست بالجبنة','Snacks',85],['French Fries','بطاطس مقلية','Snacks',60],['Brownie','براوني','Snacks',75]
+].map(([name, ar, cat, price], i) => ({id: 'p' + i, name, ar, cat, catAr: {'Coffee': 'قهوة', 'Cold Drinks': 'مشروبات باردة', 'Snacks': 'سناكس'}[cat], price}));
+// Beispielprodukte aus der deutschen Vorversion umbenennen; eigene Produkte und Preise bleiben unberührt.
+const OLD_NAMES = {'Doppelter Espresso': 'Double Espresso', 'Türkischer Kaffee': 'Turkish Coffee', 'Wasser 0,5 l': 'Water 0.5 l', 'Eiskaffee': 'Iced Coffee', 'Zitrone-Minze': 'Lemon Mint', 'Mangosaft': 'Mango Juice', 'Toast mit Käse': 'Cheese Toast', 'Pommes': 'French Fries'};
+const OLD_CATS = {'Kaffee': 'Coffee', 'Kaltgetränke': 'Cold Drinks'};
+function migrate(list) {
+  return list.map(p => {
+    if (p.ar !== undefined) return p;
+    const name = OLD_NAMES[p.name] || p.name, cat = OLD_CATS[p.cat] || p.cat;
+    return {...p, name, cat, ar: (DEF_PRODUCTS.find(d => d.name === name) || {}).ar || '', catAr: (DEF_PRODUCTS.find(d => d.cat === cat) || {}).catAr || ''};
+  });
+}
 
 function load(key, def) {
   let raw = null;
@@ -138,20 +168,20 @@ function load(key, def) {
   } catch (e) {
     // Beschädigte Daten nie still überschreiben: Kopie aufheben.
     try { if (raw) localStorage.setItem(PRE + key + '.defekt.' + Date.now(), raw); } catch (_) {}
-    warn('Gespeicherte Daten (' + key + ') konnten nicht gelesen werden.');
+    warn('Saved data (' + key + ') could not be read.', 'تعذرت قراءة البيانات المحفوظة.');
     return def;
   }
 }
 function save(key, val) {
   try { localStorage.setItem(PRE + key, JSON.stringify(val)); return true; }
-  catch (e) { warn('Speichern fehlgeschlagen! Speicher voll oder gesperrt. Bitte unter „Produkte“ sichern und alte Bestellungen löschen.'); return false; }
+  catch (e) { warn('Saving failed! Storage is full or blocked. Go to Products, make a backup and delete old orders.', 'فشل الحفظ! الذاكرة ممتلئة أو محظورة. افتح المنتجات واحفظ نسخة احتياطية ثم احذف الطلبات القديمة.'); return false; }
 }
-function warn(msg) { $('warn').textContent = msg; $('warn').classList.remove('hidden'); }
+function warn(en, ar) { $('warn').innerHTML = bi(en, ar); $('warn').classList.remove('hidden'); }
 
 const emptyCart = () => ({qty: {}, table: null, pay: 'bar', note: ''});
 let products, orders, settings, cart, nextNo;
 function loadAll() {
-  products = load('products', DEF_PRODUCTS);
+  products = migrate(load('products', DEF_PRODUCTS));
   orders = load('orders', []);
   settings = {...DEF_SET, ...load('settings', {})};
   cart = {...emptyCart(), ...load('cart', {})};
@@ -160,7 +190,7 @@ function loadAll() {
 // Betriebstag: Mit "Tageswechsel um 4 Uhr" zählt 01:30 Uhr noch zum Vortag.
 const dayKey = ts => { const d = new Date(ts); d.setHours(d.getHours() - settings.dayCut); return ymd(d); };
 
-let tab = 'kasse', cat = 'Alle', day = null, histLimit = 60;
+let tab = 'kasse', cat = 'All', day = null, histLimit = 60;
 
 /* ---------- Bon-Aufbau: Liste von Zeilen, die Text- und Grafikdruck gemeinsam nutzen ---------- */
 const cols = () => settings.width === 80 ? 48 : 32;
@@ -183,10 +213,16 @@ function receipt() {
   const api = {
     L,
     text(t, o = {}) { const w = o.w || 1; wrap(T(t), Math.floor(cols() / w), o.indent).forEach(t => L.push({t, a: o.a || 'l', b: !!o.b, w, h: o.h || 1})); return api; },
+    // Arabische Zeile; im reinen Textdruck entfällt sie, weil Drucker dort kein Arabisch können.
+    ar(t, o = {}) {
+      if (!t || settings.mode === 'text') return api;
+      const z = o.z || 1, pad = o.pad || 0;
+      wrap(t, Math.floor((cols() - pad) / z)).forEach(t => L.push({t, a: o.a || 'l', b: !!o.b, w: z, h: z, rtl: true, pad})); return api;
+    },
     pair(l, r, o = {}) {
       const room = cols() - r.length - 1, parts = wrap(T(l), room, o.indent);
       parts.forEach((t, i) => L.push({t: i ? t : t.padEnd(room) + ' ' + r, l: t, r: i ? '' : r, a: 'l', b: !!o.b, w: 1, h: o.h || 1}));
-      return api;
+      return api.ar(o.ar, {pad: o.pad});
     },
     hr() { L.push({t: '-'.repeat(cols()), hr: true, a: 'l', w: 1, h: 1}); return api; },
     gap() { L.push({t: '', a: 'l', w: 1, h: 1}); return api; }
@@ -195,35 +231,38 @@ function receipt() {
 }
 function kitchenReceipt(o, kind) {
   const r = receipt();
-  if (kind === 'storno') r.text('*** STORNO ***', {a: 'c', b: 1, w: 2, h: 2}).gap();
-  if (kind === 'kopie') r.text('*** NACHDRUCK ***', {a: 'c', b: 1}).gap();
+  if (kind === 'storno') r.text('*** VOID ***', {a: 'c', b: 1, w: 2, h: 2}).ar('طلب ملغي', {a: 'c', b: 1, z: 1.6}).gap();
+  if (kind === 'kopie') r.text('*** REPRINT ***', {a: 'c', b: 1}).ar('نسخة معادة', {a: 'c', b: 1}).gap();
   const big = settings.width === 80 ? 4 : 3;
-  r.text(settings.shop, {a: 'c'}).pair(fDate(o.ts) + ' ' + fTime(o.ts), 'Bon ' + bonNo(o.no)).hr()
-   .text(tableName(o.table).toUpperCase(), {a: 'c', b: 1, w: big, h: big}).hr();
-  o.items.forEach(i => r.text(`${i.qty}x ${i.name}`, {b: 1, h: 2, indent: '   '}));
-  if (o.note) r.hr().text('SONDERWUNSCH:', {b: 1}).text(o.note, {b: 1, h: 2});
+  r.text(settings.shop, {a: 'c'}).pair(fDate(o.ts) + ' ' + fTime(o.ts), 'Order ' + bonNo(o.no)).hr()
+   .text(tableName(o.table).toUpperCase(), {a: 'c', b: 1, w: big, h: big}).ar(tableAr(o.table), {a: 'c', b: 1, z: 1.8}).hr();
+  o.items.forEach(i => r.text(`${i.qty}x ${i.name}`, {b: 1, h: 2, indent: '   '}).ar(i.ar, {b: 1, z: 1.3, pad: 3}));
+  if (o.note) {
+    r.hr().text('SPECIAL REQUEST:', {b: 1}).ar('طلب خاص:', {b: 1});
+    o.note.split('\n').forEach(n => /[\u0600-\u06ff]/.test(n) && settings.mode !== 'text' ? r.ar(n, {a: 'r', b: 1, z: 1.5}) : r.text(n, {b: 1, h: 2}));
+  }
   return r.hr().L;
 }
 function stats(key) {
   const all = orders.filter(o => dayKey(o.ts) === key), ok = all.filter(o => !o.canceled), st = all.filter(o => o.canceled);
   const tot = list => r2(list.reduce((s, o) => s + o.total, 0));
   const map = new Map();
-  ok.forEach(o => o.items.forEach(i => { const m = map.get(i.name) || {name: i.name, qty: 0, sum: 0}; m.qty += i.qty; m.sum = r2(m.sum + i.qty * i.price); map.set(i.name, m); }));
+  ok.forEach(o => o.items.forEach(i => { const m = map.get(i.name) || {name: i.name, ar: i.ar || '', qty: 0, sum: 0}; m.qty += i.qty; m.sum = r2(m.sum + i.qty * i.price); map.set(i.name, m); }));
   const bar = ok.filter(o => o.pay === 'bar'), karte = ok.filter(o => o.pay === 'karte');
   return {all, ok, st, total: tot(ok), stTotal: tot(st), bar: tot(bar), barN: bar.length, karte: tot(karte), karteN: karte.length,
     top: [...map.values()].sort((a, b) => b.qty - a.qty || b.sum - a.sum)};
 }
 function dayReceipt(key) {
   const s = stats(key), now = Date.now(), r = receipt();
-  r.text(settings.shop, {a: 'c'}).text('TAGESABSCHLUSS', {a: 'c', b: 1, w: 2, h: 2}).text(fDate(keyToDate(key)), {a: 'c', b: 1, h: 2})
-   .text(`Gedruckt ${fDate(now)} ${fTime(now)}`, {a: 'c'}).hr()
-   .pair('UMSATZ EGP', num(s.total), {b: 1, h: 2}).hr()
-   .pair('Anzahl Bons', String(s.ok.length)).pair(`Bar (${s.barN})`, num(s.bar)).pair(`Karte (${s.karteN})`, num(s.karte))
-   .pair(`Storniert (${s.st.length})`, num(s.stTotal));
-  if (s.all.length) { const n = s.all.map(o => o.no); r.pair('Bon-Nummern', bonNo(Math.min(...n)) + '-' + bonNo(Math.max(...n))); }
-  r.hr().text('VERKAUFTE ARTIKEL', {b: 1});
-  s.top.forEach(i => r.pair(`${i.qty}x ${i.name}`, num(i.sum), {indent: '   '}));
-  if (!s.top.length) r.text('Keine Artikel verkauft');
+  r.text(settings.shop, {a: 'c'}).text('DAILY REPORT', {a: 'c', b: 1, w: 2, h: 2}).ar('تقرير اليوم', {a: 'c', b: 1, z: 1.4}).text(fDate(keyToDate(key)), {a: 'c', b: 1, h: 2})
+   .text(`Printed ${fDate(now)} ${fTime(now)}`, {a: 'c'}).hr()
+   .pair('SALES EGP', num(s.total), {b: 1, h: 2, ar: 'المبيعات بالجنيه'}).hr()
+   .pair('Orders', String(s.ok.length), {ar: 'عدد الطلبات'}).pair(`Cash (${s.barN})`, num(s.bar), {ar: 'نقدًا'}).pair(`Card (${s.karteN})`, num(s.karte), {ar: 'بطاقة'})
+   .pair(`Voided (${s.st.length})`, num(s.stTotal), {ar: 'ملغي'});
+  if (s.all.length) { const n = s.all.map(o => o.no); r.pair('Order numbers', bonNo(Math.min(...n)) + '-' + bonNo(Math.max(...n)), {ar: 'أرقام الطلبات'}); }
+  r.hr().text('ITEMS SOLD', {b: 1}).ar('الأصناف المباعة', {b: 1});
+  s.top.forEach(i => r.pair(`${i.qty}x ${i.name}`, num(i.sum), {indent: '   ', ar: i.ar, pad: 3}));
+  if (!s.top.length) r.text('Nothing sold').ar('لا توجد مبيعات');
   return r.hr().L;
 }
 
@@ -244,7 +283,7 @@ function textBytes(lines) {
 function drawReceipt(lines, zoom = 1) {
   const W = settings.width === 80 ? 576 : 384, c = document.createElement('canvas');
   const HT = lines.reduce((s, l) => s + 24 * l.h + 6, 12);
-  c.width = W * zoom; c.height = HT * zoom;
+  c.width = W * zoom; c.height = Math.ceil(HT * zoom);
   const g = c.getContext('2d', {willReadFrequently: true});
   g.scale(zoom, zoom); g.fillStyle = '#fff'; g.fillRect(0, 0, W, HT); g.fillStyle = '#000'; g.textBaseline = 'middle';
   let y = 6;
@@ -255,7 +294,11 @@ function drawReceipt(lines, zoom = 1) {
       g.save(); g.translate(0, y + H / 2); g.scale(l.w, l.h);
       g.font = (l.b ? 'bold ' : '') + '20px monospace';
       const put = (t, a, x, max) => { g.textAlign = a; g.fillText(t, x, 0, max); };
-      if (l.r) { const rw = l.r.length * 12; put(l.r, 'right', W, rw); put(l.l, 'left', 0, W - rw - 12); }
+      if (l.rtl) {
+        g.direction = 'rtl';
+        const p = l.pad * 12 / l.w, full = W / l.w - p;
+        put(l.t, l.a === 'c' ? 'center' : l.a === 'r' ? 'right' : 'left', l.a === 'c' ? W / 2 / l.w : l.a === 'r' ? W / l.w : p, full);
+      } else if (l.r) { const rw = l.r.length * 12; put(l.r, 'right', W, rw); put(l.l, 'left', 0, W - rw - 12); }
       else if (l.a === 'c') put(l.t, 'center', W / 2 / l.w, W / l.w);
       else if (l.t.trim()) { const lead = (l.t.length - l.t.trimStart().length) * 12; put(l.t.trim(), 'left', lead, W / l.w - lead); }
       g.restore();
@@ -301,12 +344,13 @@ function printReceipt(lines) { if (!useRawBT()) return printSystem(lines); openR
 // Feste Farbe je Kategorie (Reihenfolge des ersten Auftretens); der Name steht immer dabei.
 const CAT_COLORS = ['#b45309','#0369a1','#15803d','#be185d','#6d28d9','#57534e'];
 const cats = () => [...new Set(products.map(p => p.cat))];
+const catAr = c => (products.find(p => p.cat === c && p.catAr) || {}).catAr || '';
 const catColor = c => CAT_COLORS[Math.min(cats().indexOf(c), CAT_COLORS.length - 1)] || '#57534e';
-const cartItems = () => products.filter(p => cart.qty[p.id] > 0).map(p => ({id: p.id, name: p.name, cat: p.cat, price: p.price, qty: cart.qty[p.id]}));
+const cartItems = () => products.filter(p => cart.qty[p.id] > 0).map(p => ({id: p.id, name: p.name, ar: p.ar || '', cat: p.cat, price: p.price, qty: cart.qty[p.id]}));
 
 let toastT;
-function toast(msg, bad) {
-  const t = $('toast'); t.textContent = msg;
+function toast(en, ar, bad) {
+  const t = $('toast'); t.innerHTML = bi(en, ar);
   t.classList.toggle('bg-red-700', !!bad); t.classList.toggle('bg-stone-900', !bad); t.classList.remove('hidden');
   clearTimeout(toastT); toastT = setTimeout(() => t.classList.add('hidden'), bad ? 4000 : 2500);
 }
@@ -314,8 +358,8 @@ function modal(html) { $('modalBox').innerHTML = html; $('modal').classList.repl
 function closeModal() { $('modal').classList.replace('flex', 'hidden'); $('modalBox').innerHTML = ''; onYes = null; }
 let onYes = null;
 function ask(title, text, yes, fn) {
-  modal(`<h2 class="text-xl font-bold">${esc(title)}</h2><p class="my-4 text-stone-700">${esc(text)}</p>
-    <div class="grid grid-cols-2 gap-2"><button data-act="close" class="btn btn-light">Abbrechen</button><button data-act="yes" class="btn btn-bad">${esc(yes)}</button></div>`);
+  modal(`<h2 class="text-xl font-bold">${bi(...title)}</h2>${para(...text)}
+    <div class="grid grid-cols-2 gap-2"><button data-act="close" class="btn btn-light">${bi('Cancel')}</button><button data-act="yes" class="btn btn-bad">${bi(yes)}</button></div>`);
   onYes = fn;
 }
 
@@ -326,28 +370,28 @@ function render() {
   ({kasse: renderKasse, verlauf: renderHistory, umsatz: renderDash, produkte: renderProducts})[tab]();
 }
 function renderKasse() {
-  const cs = cats(); if (cat !== 'Alle' && !cs.includes(cat)) cat = 'Alle';
-  $('cats').innerHTML = ['Alle', ...cs].map(c => `<button data-act="cat" data-cat="${esc(c)}" aria-pressed="${c === cat}" class="btn min-h-14 px-5 text-lg text-white ${c === cat ? 'ring-4 ring-stone-900 ring-offset-2' : ''}" style="background:${c === 'Alle' ? '#44403c' : catColor(c)}">${esc(c)}</button>`).join('');
-  $('tiles').innerHTML = products.filter(p => cat === 'Alle' || p.cat === cat).map(p => {
+  const cs = cats(); if (cat !== 'All' && !cs.includes(cat)) cat = 'All';
+  $('cats').innerHTML = ['All', ...cs].map(c => `<button data-act="cat" data-cat="${esc(c)}" aria-pressed="${c === cat}" class="btn min-h-14 px-5 text-lg text-white ${c === cat ? 'ring-4 ring-stone-900 ring-offset-2' : ''}" style="background:${c === 'All' ? '#44403c' : catColor(c)}">${bi(c, c === 'All' ? AR.All : catAr(c))}</button>`).join('');
+  $('tiles').innerHTML = products.filter(p => cat === 'All' || p.cat === cat).map(p => {
     const q = cart.qty[p.id] || 0;
     return `<button data-act="add" data-id="${esc(p.id)}" class="relative flex min-h-24 touch-manipulation flex-col justify-between rounded-lg border border-stone-300 border-t-4 bg-white p-3 text-left active:bg-stone-200" style="border-top-color:${catColor(p.cat)}">
-      <span class="break-words pr-8 text-lg font-semibold leading-tight">${esc(p.name)}</span><span class="tabular-nums text-stone-600">${egp(p.price)}</span>
+      <span class="break-words pr-8 text-lg font-semibold leading-tight">${bi(p.name, p.ar)}</span><span class="mt-1 tabular-nums text-stone-600">${egp(p.price)}</span>
       ${q ? `<span class="absolute right-2 top-2 min-w-8 rounded-full bg-stone-900 px-2 py-1 text-center text-sm font-bold text-white">${q}</span>` : ''}</button>`;
-  }).join('') || '<p class="col-span-full p-6 text-stone-600">Noch keine Produkte. Lege sie im Tab „Produkte“ an.</p>';
+  }).join('') || '<p class="col-span-full p-6 text-stone-600">' + bi('No products yet. Add them in the Products tab.', 'لا توجد منتجات بعد. أضفها من صفحة المنتجات.') + '</p>';
   renderCart();
 }
 function renderCart() {
   const items = cartItems();
-  $('tableBtn').textContent = cart.table === null ? 'Tisch wählen' : tableName(cart.table);
+  $('tableBtn').innerHTML = cart.table === null ? bi('Choose table') : bi(tableName(cart.table), tableAr(cart.table));
   $('tableBtn').className = 'btn min-h-14 flex-1 text-xl ' + (cart.table === null ? 'border-2 border-dashed border-amber-600 bg-amber-50 text-amber-900' : 'bg-stone-900 text-white');
   $('cart').innerHTML = items.map(i => `<div class="flex items-center gap-2 py-2">
-      <div class="min-w-0 flex-1"><div class="break-words font-semibold leading-tight">${esc(i.name)}</div><div class="text-sm tabular-nums text-stone-600">${egp(r2(i.price * i.qty))}</div></div>
-      <button data-act="sub" data-id="${esc(i.id)}" class="btn btn-light w-12 text-2xl" aria-label="${esc(i.name)} weniger">−</button>
+      <div class="min-w-0 flex-1"><div class="break-words font-semibold leading-tight">${bi(i.name, i.ar)}</div><div class="text-sm tabular-nums text-stone-600">${egp(r2(i.price * i.qty))}</div></div>
+      <button data-act="sub" data-id="${esc(i.id)}" class="btn btn-light w-12 text-2xl" aria-label="${esc(i.name)} less">−</button>
       <span class="w-8 text-center text-xl font-bold tabular-nums">${i.qty}</span>
-      <button data-act="add" data-id="${esc(i.id)}" class="btn btn-light w-12 text-2xl" aria-label="${esc(i.name)} mehr">+</button></div>`).join('')
-    || '<p class="py-6 text-center text-stone-600">Tippe auf Produkte, um sie hinzuzufügen.</p>';
+      <button data-act="add" data-id="${esc(i.id)}" class="btn btn-light w-12 text-2xl" aria-label="${esc(i.name)} more">+</button></div>`).join('')
+    || '<p class="txt-c py-6 text-center text-stone-600">' + bi('Tap products to add them.', 'اضغط على المنتجات لإضافتها.') + '</p>';
   if ($('note').value !== cart.note) $('note').value = cart.note;
-  $('pay').innerHTML = [['bar', 'Bar'], ['karte', 'Karte']].map(([k, t]) => `<button data-act="pay" data-pay="${k}" aria-pressed="${cart.pay === k}" class="btn ${cart.pay === k ? 'bg-stone-900 text-white' : 'btn-light'}">${t}</button>`).join('');
+  $('pay').innerHTML = [['bar', 'Cash'], ['karte', 'Card']].map(([k, t]) => `<button data-act="pay" data-pay="${k}" aria-pressed="${cart.pay === k}" class="btn ${cart.pay === k ? 'bg-stone-900 text-white' : 'btn-light'}">${bi(t)}</button>`).join('');
   $('total').textContent = egp(sumOf(items));
   $('bookBtn').disabled = !items.length;
 }
@@ -355,18 +399,18 @@ function changeCart() { save('cart', cart); renderKasse(); }
 
 function pickTable(thenBook) {
   const b = (v, t, c = '') => `<button data-act="setTable" data-table="${v}" data-book="${thenBook ? 1 : ''}" class="btn min-h-16 text-xl ${c} ${String(cart.table) === String(v) ? 'bg-stone-900 text-white' : 'btn-light'}">${t}</button>`;
-  modal(`<h2 class="mb-3 text-xl font-bold">${thenBook ? 'Für welchen Tisch buchen?' : 'Tisch wählen'}</h2><div class="grid grid-cols-4 gap-2">${b('takeaway', 'Takeaway', 'col-span-4')}
-    ${Array.from({length: settings.tables}, (_, i) => b(i + 1, i + 1)).join('')}</div><button data-act="close" class="btn btn-light mt-4 w-full">Abbrechen</button>`);
+  modal(`<h2 class="mb-3 text-xl font-bold">${bi(thenBook ? 'Which table is this order for?' : 'Choose table')}</h2><div class="grid grid-cols-4 gap-2">${b('takeaway', bi('Takeaway'), 'col-span-4')}
+    ${Array.from({length: settings.tables}, (_, i) => b(i + 1, i + 1)).join('')}</div><button data-act="close" class="btn btn-light mt-4 w-full">${bi('Cancel')}</button>`);
 }
 function book() {
   const items = cartItems(); if (!items.length) return;
   if (cart.table === null) return pickTable(true);
   const o = {no: nextNo, ts: Date.now(), table: cart.table, pay: cart.pay, note: cart.note.trim(), items: items.map(({id, ...i}) => i), total: sumOf(items), canceled: null};
   orders.push(o);
-  if (!save('orders', orders)) { orders.pop(); return toast('Nicht gebucht: Speichern fehlgeschlagen.', true); }
+  if (!save('orders', orders)) { orders.pop(); return toast('Not booked: saving failed.', 'لم يتم التسجيل: فشل الحفظ.', true); }
   nextNo++; save('nextNo', nextNo);
   cart = emptyCart(); changeCart();
-  toast(`Bon ${bonNo(o.no)} gebucht`);
+  toast(`Order ${bonNo(o.no)} booked`, `تم تسجيل الطلب ${noAr(o.no)}`);
   printReceipt(kitchenReceipt(o));
 }
 
@@ -374,57 +418,62 @@ function renderHistory() {
   const list = [...orders].reverse(), shown = list.slice(0, histLimit); let last = '', h = '';
   for (const o of shown) {
     const k = dayKey(o.ts);
-    if (k !== last) { h += `<h2 class="mb-2 mt-5 text-lg font-bold first:mt-0">${k === dayKey(Date.now()) ? 'Heute, ' : ''}${fDate(keyToDate(k))}</h2>`; last = k; }
+    if (k !== last) { h += `<h2 class="mb-2 mt-5 text-lg font-bold first:mt-0">${k === dayKey(Date.now()) ? 'Today, ' : ''}${fDate(keyToDate(k))}</h2>`; last = k; }
     h += `<article class="card mb-2 flex flex-wrap items-center gap-3 ${o.canceled ? 'bg-stone-200' : ''}">
       <div class="w-24 shrink-0"><div class="text-lg font-bold tabular-nums">${bonNo(o.no)}</div><div class="tabular-nums text-stone-600">${fTime(o.ts)}</div></div>
-      <div class="min-w-52 flex-1"><div class="font-semibold">${tableName(o.table)}${o.canceled ? ' <span class="ml-1 rounded bg-red-700 px-2 py-0.5 text-sm text-white">Storniert</span>' : ''}</div>
-        <div class="break-words text-stone-600">${o.items.map(i => i.qty + '× ' + esc(i.name)).join(', ')}</div>${o.note ? `<div class="break-words font-semibold">${esc(o.note)}</div>` : ''}</div>
-      <div class="text-right"><div class="text-lg font-bold tabular-nums ${o.canceled ? 'line-through' : ''}">${egp(o.total)}</div><div class="text-stone-600">${o.pay === 'bar' ? 'Bar' : 'Karte'}</div></div>
-      <div class="flex gap-2"><button data-act="view" data-no="${o.no}" class="btn btn-light">Ansehen</button><button data-act="reprint" data-no="${o.no}" class="btn btn-light">Drucken</button>
-        ${o.canceled ? '' : `<button data-act="cancel" data-no="${o.no}" class="btn btn-light text-red-700">Stornieren</button>`}</div></article>`;
+      <div class="min-w-52 flex-1"><div class="font-semibold">${tableName(o.table)} <span class="font-normal text-stone-600" lang="ar">${tableAr(o.table)}</span>${o.canceled ? ' <span class="ml-1 rounded bg-red-700 px-2 py-0.5 text-sm text-white">Voided <span lang="ar">ملغي</span></span>' : ''}</div>
+        <div class="break-words text-stone-600">${o.items.map(i => i.qty + '× ' + esc(i.name)).join(', ')}</div>${o.items.some(i => i.ar) ? `<div class="break-words text-left text-sm text-stone-600" lang="ar" dir="rtl">${o.items.map(i => i.qty + '× ' + esc(i.ar || i.name)).join('، ')}</div>` : ''}${o.note ? `<div class="whitespace-pre-line break-words font-semibold" dir="auto">${esc(o.note)}</div>` : ''}</div>
+      <div class="text-right"><div class="text-lg font-bold tabular-nums ${o.canceled ? 'line-through' : ''}">${egp(o.total)}</div><div class="text-stone-600">${o.pay === 'bar' ? 'Cash' : 'Card'} <span lang="ar">${o.pay === 'bar' ? AR.Cash : AR.Card}</span></div></div>
+      <div class="flex gap-2"><button data-act="view" data-no="${o.no}" class="btn btn-light">${bi('View')}</button><button data-act="reprint" data-no="${o.no}" class="btn btn-light">${bi('Print')}</button>
+        ${o.canceled ? '' : `<button data-act="cancel" data-no="${o.no}" class="btn btn-light text-red-700">${bi('Void')}</button>`}</div></article>`;
   }
-  if (list.length > histLimit) h += '<button data-act="more" class="btn btn-light w-full">Ältere anzeigen</button>';
-  $('history').innerHTML = h || '<p class="p-8 text-center text-stone-600">Noch keine Bestellungen. Gebuchte Bons erscheinen hier.</p>';
+  if (list.length > histLimit) h += '<button data-act="more" class="btn btn-light w-full">' + bi('Show older') + '</button>';
+  $('history').innerHTML = h || '<p class="txt-c p-8 text-center text-stone-600">' + bi('No orders yet. Booked orders appear here.', 'لا توجد طلبات بعد. ستظهر الطلبات المسجلة هنا.') + '</p>';
 }
 
 function renderDash() {
   if (!day) day = dayKey(Date.now());
   $('day').value = day;
   const s = stats(day), max = s.top.length ? s.top[0].qty : 1, pct = v => s.total ? Math.round(v / s.total * 100) + ' %' : '–';
-  const tile = (t, v, sub = '') => `<div class="card"><div class="text-stone-600">${t}</div><div class="text-2xl font-bold">${v}</div><div class="text-sm text-stone-600">${sub}</div></div>`;
-  const bons = n => n + (n === 1 ? ' Bon' : ' Bons');
+  const tile = (t, v, sub = '') => `<div class="card"><div class="text-stone-600">${bi(t)}</div><div class="text-2xl font-bold">${v}</div><div class="text-sm text-stone-600">${sub}</div></div>`;
+  const bons = n => n + (n === 1 ? ' order' : ' orders');
   $('dash').innerHTML = `<div class="grid grid-cols-2 gap-3 lg:grid-cols-4">
-      <div class="card col-span-2 row-span-2 flex flex-col justify-center"><div class="text-stone-600">Tagesumsatz</div><div class="text-5xl font-bold">${egp(s.total)}</div></div>
-      ${tile('Anzahl Bons', s.ok.length, s.ok.length ? 'Ø ' + egp(r2(s.total / s.ok.length)) + ' pro Bon' : '')}
-      ${tile('Storniert', s.st.length, s.st.length ? egp(s.stTotal) + ', nicht im Umsatz' : '')}
-      ${tile('Bar', egp(s.bar), pct(s.bar) + ', ' + bons(s.barN))}${tile('Karte', egp(s.karte), pct(s.karte) + ', ' + bons(s.karteN))}</div>
-    <section class="card mt-3"><h2 class="mb-3 text-xl font-bold">Meistverkaufte Artikel</h2>${s.top.slice(0, 10).map(i => `<div class="grid grid-cols-[minmax(0,11rem)_1fr_3.5rem_7rem] items-center gap-3 py-1.5">
-      <span class="break-words leading-tight">${esc(i.name)}</span><span class="h-4"><span class="block h-4 rounded-r bg-emerald-700" style="width:${i.qty / max * 100}%"></span></span>
-      <span class="text-right font-bold tabular-nums">${i.qty}×</span><span class="text-right tabular-nums text-stone-600">${egp(i.sum)}</span></div>`).join('') || '<p class="text-stone-600">An diesem Tag wurde noch nichts verkauft.</p>'}</section>`;
+      <div class="card col-span-2 row-span-2 flex flex-col justify-center"><div class="mb-2 text-xl text-stone-600">${bi(day === dayKey(Date.now()) ? 'Sales today' : 'Sales this day')}</div><div class="text-5xl font-bold">${egp(s.total)}</div></div>
+      ${tile('Orders', s.ok.length, s.ok.length ? 'Ø ' + egp(r2(s.total / s.ok.length)) + ' per order' : '')}
+      ${tile('Voided', s.st.length, s.st.length ? egp(s.stTotal) + ', not in sales' : '')}
+      ${tile('Cash', egp(s.bar), pct(s.bar) + ', ' + bons(s.barN))}${tile('Card', egp(s.karte), pct(s.karte) + ', ' + bons(s.karteN))}</div>
+    <section class="card mt-3"><h2 class="mb-3 text-xl font-bold">${bi('Best sellers')}</h2>${s.top.slice(0, 10).map(i => `<div class="grid grid-cols-[minmax(0,11rem)_1fr_3.5rem_7rem] items-center gap-3 py-1.5">
+      <span class="break-words leading-tight">${bi(i.name, i.ar)}</span><span class="h-4"><span class="block h-4 rounded-r bg-emerald-700" style="width:${i.qty / max * 100}%"></span></span>
+      <span class="text-right font-bold tabular-nums">${i.qty}×</span><span class="text-right tabular-nums text-stone-600">${egp(i.sum)}</span></div>`).join('') || `<p class="text-stone-600">${bi('Nothing sold on this day yet.', 'لا توجد مبيعات في هذا اليوم.')}</p>`}</section>`;
 }
 
 function renderProducts() {
-  $('products').innerHTML = cats().map(c => `<h3 class="mt-4 flex items-center gap-2 font-bold"><span class="h-3 w-3 rounded-sm" style="background:${catColor(c)}"></span>${esc(c)}</h3><div class="divide-y divide-stone-200">${products.filter(p => p.cat === c).map(p =>
-    `<div class="flex items-center gap-3 py-2"><span class="min-w-0 flex-1 break-words">${esc(p.name)}</span><span class="font-semibold tabular-nums">${egp(p.price)}</span><button data-act="editProduct" data-id="${esc(p.id)}" class="btn btn-light">Ändern</button></div>`).join('')}</div>`).join('') || '<p class="text-stone-600">Noch keine Produkte.</p>';
-  const sel = (k, t, opts) => `<label class="block"><span class="mb-1 block text-sm text-stone-600">${t}</span><select data-set="${k}" class="field">${opts.map(([v, n]) => `<option value="${v}" ${String(settings[k]) === String(v) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>`;
-  $('settings').innerHTML = `<label class="block"><span class="mb-1 block text-sm text-stone-600">Name auf dem Bon</span><input data-set="shop" maxlength="60" class="field" value="${esc(settings.shop)}"></label>`
-    + `<label class="block"><span class="mb-1 block text-sm text-stone-600">Anzahl Tische</span><input data-set="tables" type="number" min="1" max="99" class="field" value="${settings.tables}"></label>`
-    + sel('width', 'Papierbreite', [[58, '58 mm'], [80, '80 mm']])
-    + sel('channel', 'Drucken über', [['auto', 'Automatisch erkennen'], ['rawbt', 'RawBT-App (Android)'], ['system', 'Druckdialog (Mac/PC)']])
-    + (useRawBT() ? '' : '<p class="text-sm text-stone-600">Im Druckdialog den Bondrucker wählen. Druckart und Papierschnitt regelt hier der Druckertreiber.</p>')
-    + sel('mode', 'Druckart (RawBT)', [['auto', 'Automatisch (empfohlen)'], ['text', 'Nur Text (ä wird ae)'], ['grafik', 'Immer als Grafik']])
-    + sel('cut', 'Papier abschneiden (RawBT)', [[true, 'Ja'], [false, 'Nein']])
-    + sel('dayCut', 'Neuer Tag beginnt um', [0, 1, 2, 3, 4, 5, 6].map(h => [h, h + ':00 Uhr']));
+  $('products').innerHTML = cats().map(c => `<h3 class="mt-4 flex items-center gap-2 font-bold"><span class="h-3 w-3 rounded-sm" style="background:${catColor(c)}"></span>${bi(c, catAr(c))}</h3><div class="divide-y divide-stone-200">${products.filter(p => p.cat === c).map(p =>
+    `<div class="flex items-center gap-3 py-2"><span class="min-w-0 flex-1 break-words">${bi(p.name, p.ar)}</span><span class="font-semibold tabular-nums">${egp(p.price)}</span><button data-act="editProduct" data-id="${esc(p.id)}" class="btn btn-light">${bi('Edit')}</button></div>`).join('')}</div>`).join('') || `<p class="text-stone-600">${bi('No products yet.', 'لا توجد منتجات بعد.')}</p>`;
+  const sel = (k, t, opts) => `<label class="block"><span class="mb-1 block text-sm text-stone-600">${bi(t)}</span><select data-set="${k}" class="field">${opts.map(([v, n]) => `<option value="${v}" ${String(settings[k]) === String(v) ? 'selected' : ''}>${n}</option>`).join('')}</select></label>`;
+  $('settings').innerHTML = `<label class="block"><span class="mb-1 block text-sm text-stone-600">${bi('Name on the order slip')}</span><input data-set="shop" maxlength="60" class="field" value="${esc(settings.shop)}"></label>`
+    + `<label class="block"><span class="mb-1 block text-sm text-stone-600">${bi('Number of tables')}</span><input data-set="tables" type="number" min="1" max="99" class="field" value="${settings.tables}"></label>`
+    + sel('width', 'Paper width', [[58, '58 mm'], [80, '80 mm']])
+    + sel('channel', 'Print via', [['auto', 'Automatic – تلقائي'], ['rawbt', 'RawBT app (Android)'], ['system', 'Print dialog (Mac/PC)']])
+    + (useRawBT() ? '' : `<p class="text-sm text-stone-600">${bi('Choose the receipt printer in the print dialog. Its driver controls paper cutting.', 'اختر طابعة الإيصالات في نافذة الطباعة. يتحكم برنامج الطابعة في قص الورق.')}</p>`)
+    + sel('mode', 'Print style (RawBT)', [['auto', 'Automatic – تلقائي'], ['text', 'Text only, no Arabic – نص بدون عربي'], ['grafik', 'Always graphics – صورة دائمًا']])
+    + sel('cut', 'Cut paper (RawBT)', [[true, 'Yes – نعم'], [false, 'No – لا']])
+    + sel('dayCut', 'New day starts at', [0, 1, 2, 3, 4, 5, 6].map(h => [h, h + ':00']))
+    + sel('csv', 'CSV format', [['de', 'Excel German (;)'], ['en', 'Excel English (,)']]);
   let used = 0; try { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); used += k.length + localStorage.getItem(k).length; } } catch (e) {}
-  $('usage').textContent = `${orders.length} Bestellungen gespeichert, Speicher ca. ${(used / 5242880 * 100).toLocaleString('de-DE', {maximumFractionDigits: 1})} % belegt.`;
+  const pc = (used / 5242880 * 100).toFixed(1);
+  $('usage').innerHTML = bi(`${orders.length} orders saved, about ${pc}% of storage used.`, `عدد الطلبات المحفوظة: ${orders.length}، المساحة المستخدمة: ${pc}%`);
 }
 function productForm(p) {
-  modal(`<form id="pform" data-id="${p ? esc(p.id) : ''}" class="space-y-3"><h2 class="text-xl font-bold">${p ? 'Produkt ändern' : 'Neues Produkt'}</h2>
-    <label class="block"><span class="mb-1 block text-sm text-stone-600">Name</span><input name="name" required maxlength="60" class="field" value="${p ? esc(p.name) : ''}"></label>
-    <label class="block"><span class="mb-1 block text-sm text-stone-600">Kategorie (vorhandene oder neue)</span><input name="cat" required maxlength="30" list="catlist" class="field" value="${p ? esc(p.cat) : ''}"><datalist id="catlist">${cats().map(c => `<option value="${esc(c)}">`).join('')}</datalist></label>
-    <label class="block"><span class="mb-1 block text-sm text-stone-600">Preis in EGP</span><input name="price" required inputmode="decimal" autocomplete="off" class="field" value="${p ? String(p.price).replace('.', ',') : ''}"></label>
-    <p id="perr" role="alert" class="font-semibold text-red-700"></p>
-    <div class="flex gap-2">${p ? `<button type="button" data-act="delProduct" data-id="${esc(p.id)}" class="btn btn-light text-red-700">Löschen</button>` : ''}<span class="flex-1"></span><button type="button" data-act="close" class="btn btn-light">Abbrechen</button><button class="btn btn-go">Speichern</button></div></form>`);
+  const f = (name, label, val, attrs = '') => `<label class="block"><span class="mb-1 block text-sm text-stone-600">${bi(label)}</span><input name="${name}" class="field" autocomplete="off" value="${esc(val)}" ${attrs}></label>`;
+  p = p || null; const v = k => p && p[k] || '';
+  modal(`<form id="pform" novalidate data-id="${esc(v('id'))}" class="space-y-3"><h2 class="text-xl font-bold">${bi(p ? 'Edit product' : 'New product')}</h2>
+    <div class="grid grid-cols-2 gap-3">${f('name', 'Name (English)', v('name'), 'maxlength="60"')}${f('ar', 'Name (Arabic)', v('ar'), 'maxlength="60" lang="ar" dir="rtl"')}
+    ${f('cat', 'Category (English)', v('cat'), 'maxlength="30" list="catlist"')}${f('catAr', 'Category (Arabic)', p ? catAr(p.cat) : '', 'maxlength="30" lang="ar" dir="rtl"')}</div>
+    <datalist id="catlist">${cats().map(c => `<option value="${esc(c)}">`).join('')}</datalist>
+    ${f('price', 'Price in EGP', p ? p.price : '', 'inputmode="decimal"')}
+    <div id="perr" role="alert" class="font-semibold text-red-700"></div>
+    <div class="flex gap-2">${p ? `<button type="button" data-act="delProduct" data-id="${esc(p.id)}" class="btn btn-light text-red-700">${bi('Delete')}</button>` : ''}<span class="flex-1"></span><button type="button" data-act="close" class="btn btn-light">${bi('Cancel')}</button><button class="btn btn-go">${bi('Save')}</button></div></form>`);
 }
 
 /* ---------- Dateien ---------- */
@@ -433,22 +482,23 @@ function download(name, text, type) {
   document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 10000);
 }
 function csv(list, name) {
-  if (!list.length) return toast('Keine Bestellungen für den Export.', true);
-  // Semikolon, Dezimalkomma und BOM: so öffnet deutsches Excel die Datei direkt richtig.
-  const q = v => { let s = String(v); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
-  const n = v => v.toFixed(2).replace('.', ',');
-  const rows = ['Bon-Nr;Betriebstag;Datum;Uhrzeit;Tisch;Zahlungsart;Status;Artikel;Kategorie;Menge;Einzelpreis EGP;Summe EGP;Sonderwunsch'];
-  list.forEach(o => o.items.forEach(i => rows.push([o.no, fDate(keyToDate(dayKey(o.ts))), fDate(o.ts), fTime(o.ts), q(tableName(o.table)), o.pay === 'bar' ? 'Bar' : 'Karte', o.canceled ? 'Storniert' : 'Gebucht', q(i.name), q(i.cat), i.qty, n(i.price), n(r2(i.price * i.qty)), q(o.note)].join(';'))));
+  if (!list.length) return toast('No orders to export.', 'لا توجد طلبات للتصدير.', true);
+  // BOM für Umlaute/Arabisch; Trennzeichen und Dezimalzeichen je nach Excel-Sprache.
+  const de = settings.csv === 'de', sep = de ? ';' : ',';
+  const q = v => { let s = String(v ?? ''); if (/^[=+\-@\t\r]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+  const n = v => de ? v.toFixed(2).replace('.', ',') : v.toFixed(2);
+  const rows = [['Order no.', 'Business day', 'Date', 'Time', 'Table', 'Payment', 'Status', 'Item', 'Item (Arabic)', 'Category', 'Quantity', 'Unit price EGP', 'Total EGP', 'Special request'].join(sep)];
+  list.forEach(o => o.items.forEach(i => rows.push([o.no, dayKey(o.ts), ymd(new Date(o.ts)), fTime(o.ts), q(tableName(o.table)), o.pay === 'bar' ? 'Cash' : 'Card', o.canceled ? 'Voided' : 'Booked', q(i.name), q(i.ar), q(i.cat), i.qty, n(i.price), n(r2(i.price * i.qty)), q(o.note)].join(sep))));
   download(name, '\ufeff' + rows.join('\r\n') + '\r\n', 'text/csv;charset=utf-8');
 }
 function validBackup(d) {
-  const str = v => typeof v === 'string', pos = v => typeof v === 'number' && isFinite(v) && v >= 0, int = v => Number.isInteger(v) && v > 0;
-  return d && d.app === 'cafepos' && Array.isArray(d.products) && d.products.every(p => p && str(p.id) && str(p.name) && str(p.cat) && pos(p.price))
+  const str = v => typeof v === 'string', opt = v => v === undefined || str(v), pos = v => typeof v === 'number' && isFinite(v) && v >= 0, int = v => Number.isInteger(v) && v > 0;
+  return d && d.app === 'cafepos' && Array.isArray(d.products) && d.products.every(p => p && str(p.id) && str(p.name) && str(p.cat) && opt(p.ar) && opt(p.catAr) && pos(p.price))
     && Array.isArray(d.orders) && d.orders.every(o => o && int(o.no) && int(o.ts) && (o.table === 'takeaway' || int(o.table)) && ['bar', 'karte'].includes(o.pay) && str(o.note) && pos(o.total)
-      && Array.isArray(o.items) && o.items.every(i => i && str(i.name) && str(i.cat) && pos(i.price) && int(i.qty)))
+      && Array.isArray(o.items) && o.items.every(i => i && str(i.name) && str(i.cat) && opt(i.ar) && pos(i.price) && int(i.qty)))
     && d.settings && str(d.settings.shop) && [58, 80].includes(d.settings.width) && int(d.settings.tables) && d.settings.tables <= 99
     && Number.isInteger(d.settings.dayCut) && ['auto', 'text', 'grafik'].includes(d.settings.mode) && typeof d.settings.cut === 'boolean'
-    && ['auto', 'rawbt', 'system', undefined].includes(d.settings.channel);
+    && ['auto', 'rawbt', 'system', undefined].includes(d.settings.channel) && ['de', 'en', undefined].includes(d.settings.csv);
 }
 
 /* ---------- Aktionen ---------- */
@@ -456,8 +506,8 @@ const byNo = d => orders.find(o => o.no === +d.no);
 function cancelOrder(no, withPrint) {
   const o = orders.find(o => o.no === no); if (!o || o.canceled) return closeModal();
   o.canceled = Date.now();
-  if (!save('orders', orders)) { o.canceled = null; return toast('Storno konnte nicht gespeichert werden.', true); }
-  closeModal(); render(); toast(`Bon ${bonNo(no)} storniert`);
+  if (!save('orders', orders)) { o.canceled = null; return toast('Void could not be saved.', 'تعذر حفظ الإلغاء.', true); }
+  closeModal(); render(); toast(`Order ${bonNo(no)} voided`, `تم إلغاء الطلب ${noAr(no)}`);
   if (withPrint) printReceipt(kitchenReceipt(o, 'storno'));
 }
 const ACT = {
@@ -466,33 +516,33 @@ const ACT = {
   add: d => { cart.qty[d.id] = Math.min((cart.qty[d.id] || 0) + 1, 999); changeCart(); },
   sub: d => { if (--cart.qty[d.id] <= 0) delete cart.qty[d.id]; changeCart(); },
   pay: d => { cart.pay = d.pay; changeCart(); },
-  clearCart: () => { if (cartItems().length || cart.note || cart.table !== null) ask('Bestellung leeren?', 'Alle Artikel, der Tisch und der Sonderwunsch werden entfernt.', 'Leeren', () => { cart = emptyCart(); changeCart(); }); },
+  clearCart: () => { if (cartItems().length || cart.note || cart.table !== null) ask(['Clear this order?', 'مسح هذا الطلب؟'], ['All items, the table and the special request will be removed.', 'سيتم حذف كل الأصناف والطاولة والطلب الخاص.'], 'Clear', () => { cart = emptyCart(); changeCart(); }); },
   pickTable: () => pickTable(false),
   setTable: d => { cart.table = d.table === 'takeaway' ? d.table : +d.table; closeModal(); changeCart(); if (d.book) book(); },
   book, close: closeModal, yes: () => { const f = onYes; closeModal(); f && f(); },
   more: () => { histLimit += 60; renderHistory(); },
   view: d => {
     const o = byNo(d);
-    modal(`<h2 class="mb-3 text-xl font-bold">Küchenbon ${bonNo(o.no)}</h2><div id="preview" class="rounded border border-stone-300 bg-white p-3"></div><button data-act="close" class="btn btn-light mt-4 w-full">Schließen</button>`);
+    modal(`<h2 class="mb-3 text-xl font-bold">${bi('Kitchen order ' + bonNo(o.no), 'طلب المطبخ ' + noAr(o.no))}</h2><div id="preview" class="rounded border border-stone-300 bg-white p-3"></div><button data-act="close" class="btn btn-light mt-4 w-full">${bi('Close')}</button>`);
     const c = drawReceipt(kitchenReceipt(o, o.canceled ? 'storno' : '')); c.className = 'mx-auto max-w-full'; $('preview').append(c);
   },
-  reprint: d => { const o = byNo(d); toast(`Bon ${bonNo(o.no)} wird gedruckt`); printReceipt(kitchenReceipt(o, o.canceled ? 'storno' : 'kopie')); },
-  cancel: d => { const o = byNo(d); modal(`<h2 class="text-xl font-bold">Bon ${bonNo(o.no)} stornieren?</h2><p class="my-4 text-stone-700">${tableName(o.table)}, ${egp(o.total)}. Der Bon bleibt im Verlauf, zählt aber nicht mehr zum Umsatz.</p>
-    <div class="grid gap-2"><button data-act="doCancel" data-no="${o.no}" data-print="1" class="btn btn-bad">Stornieren &amp; Storno-Bon an Küche</button><button data-act="doCancel" data-no="${o.no}" class="btn btn-light text-red-700">Nur stornieren</button><button data-act="close" class="btn btn-light">Abbrechen</button></div>`); },
+  reprint: d => { const o = byNo(d); toast(`Printing order ${bonNo(o.no)}`, `جارٍ طباعة الطلب ${noAr(o.no)}`); printReceipt(kitchenReceipt(o, o.canceled ? 'storno' : 'kopie')); },
+  cancel: d => { const o = byNo(d); modal(`<h2 class="text-xl font-bold">${bi(`Void order ${bonNo(o.no)}?`, `إلغاء الطلب ${noAr(o.no)}؟`)}</h2>${para(`${tableName(o.table)}, ${egp(o.total)}. The order stays in the history but no longer counts as sales.`, 'يبقى الطلب في السجل لكنه لا يُحسب ضمن المبيعات.')}
+    <div class="grid gap-2"><button data-act="doCancel" data-no="${o.no}" data-print="1" class="btn btn-bad">${bi('Void & notify kitchen')}</button><button data-act="doCancel" data-no="${o.no}" class="btn btn-light text-red-700">${bi('Void only')}</button><button data-act="close" class="btn btn-light">${bi('Cancel')}</button></div>`); },
   doCancel: d => cancelOrder(+d.no, !!d.print),
   dayStep: d => { const x = keyToDate(day); x.setDate(x.getDate() + +d.n); day = ymd(x); renderDash(); },
   today: () => { day = null; renderDash(); },
-  printDay: () => { toast('Tagesabschluss wird gedruckt'); printReceipt(dayReceipt(day)); },
-  csvDay: () => csv(orders.filter(o => dayKey(o.ts) === day), `umsatz-${day}.csv`),
-  csvAll: () => csv(orders, `umsatz-gesamt-${ymd(new Date())}.csv`),
+  printDay: () => { toast('Printing daily report', 'جارٍ طباعة تقرير اليوم'); printReceipt(dayReceipt(day)); },
+  csvDay: () => csv(orders.filter(o => dayKey(o.ts) === day), `sales-${day}.csv`),
+  csvAll: () => csv(orders, `sales-all-${ymd(new Date())}.csv`),
   editProduct: d => productForm(products.find(p => p.id === d.id)),
-  delProduct: d => { const p = products.find(p => p.id === d.id); ask(`${p.name} löschen?`, 'Bereits gebuchte Bestellungen bleiben unverändert.', 'Löschen', () => { products = products.filter(x => x !== p); delete cart.qty[p.id]; save('products', products); save('cart', cart); render(); }); },
-  testPrint: () => printReceipt(kitchenReceipt({no: 0, ts: Date.now(), table: 7, items: [{qty: 2, name: 'Cappuccino'}, {qty: 1, name: 'Club Sandwich'}], note: 'Testdruck: ohne Zwiebeln'})),
-  backup: () => download(`kasse-sicherung-${ymd(new Date())}.json`, JSON.stringify({app: 'cafepos', products, orders, settings, nextNo}), 'application/json'),
+  delProduct: d => { const p = products.find(p => p.id === d.id); ask([`Delete ${p.name}?`, `حذف ${p.ar || p.name}؟`], ['Orders already booked stay unchanged.', 'لن تتغير الطلبات المسجلة.'], 'Delete', () => { products = products.filter(x => x !== p); delete cart.qty[p.id]; save('products', products); save('cart', cart); render(); }); },
+  testPrint: () => printReceipt(kitchenReceipt({no: 0, ts: Date.now(), table: 7, items: [{qty: 2, name: 'Cappuccino', ar: 'كابتشينو'}, {qty: 1, name: 'Club Sandwich', ar: 'كلوب ساندويتش'}], note: 'Test: no onions\nتجربة: بدون بصل'})),
+  backup: () => download(`pos-backup-${ymd(new Date())}.json`, JSON.stringify({app: 'cafepos', products, orders, settings, nextNo}), 'application/json'),
   restore: () => $('file').click(),
   purge: () => { const lim = Date.now() - 90 * 864e5, n = orders.filter(o => o.ts < lim).length;
-    if (!n) return toast('Keine Bestellungen älter als 90 Tage.');
-    ask(`${n} alte Bestellungen löschen?`, 'Das lässt sich nicht rückgängig machen. Lade vorher eine Sicherung oder den CSV-Export herunter.', 'Endgültig löschen', () => { save('nextNo', nextNo); orders = orders.filter(o => o.ts >= lim); if (save('orders', orders)) $('warn').classList.add('hidden'); render(); }); }
+    if (!n) return toast('No orders older than 90 days.', 'لا توجد طلبات أقدم من 90 يومًا.');
+    ask([`Delete ${n} old orders?`, `حذف الطلبات القديمة؟ العدد: ${n}`], ['This cannot be undone. Download a backup or the CSV export first.', 'لا يمكن التراجع عن ذلك. نزّل نسخة احتياطية أو ملف CSV أولًا.'], 'Delete permanently', () => { save('nextNo', nextNo); orders = orders.filter(o => o.ts >= lim); if (save('orders', orders)) $('warn').classList.add('hidden'); render(); }); }
 };
 document.addEventListener('click', e => {
   if (e.target === $('modal') && !$('pform')) return closeModal();
@@ -503,35 +553,40 @@ $('note').addEventListener('input', e => { cart.note = e.target.value; save('car
 $('day').addEventListener('change', e => { day = e.target.value || null; renderDash(); });
 document.addEventListener('submit', e => {
   e.preventDefault();
-  const f = e.target, name = f.elements.name.value.trim(), c = f.elements.cat.value.trim(), raw = f.elements.price.value.trim();
-  if (!name || !c) return void ($('perr').textContent = 'Bitte Name und Kategorie eingeben.');
-  if (!/^\d{1,6}([.,]\d{1,2})?$/.test(raw)) return void ($('perr').textContent = 'Bitte einen gültigen Preis eingeben, z. B. 75 oder 75,50.');
-  const price = Number(raw.replace(',', '.')), p = products.find(p => p.id === f.dataset.id);
-  if (p) Object.assign(p, {name, cat: c, price}); else products.push({id: uid(), name, cat: c, price});
-  if (save('products', products)) toast('Produkt gespeichert');
+  const f = e.target, val = k => f.elements[k].value.trim(), name = val('name'), c = val('cat'), raw = val('price');
+  const err = (en, ar) => { $('perr').innerHTML = bi(en, ar); };
+  if (!name || !c) return err('Enter a name and a category in English.', 'أدخل الاسم والفئة بالإنجليزية.');
+  if (!/^\d{1,6}([.,]\d{1,2})?$/.test(raw)) return err('Enter a valid price, e.g. 75 or 75.50.', 'أدخل سعرًا صحيحًا، مثل 75 أو 75.50.');
+  const p = products.find(p => p.id === f.dataset.id), data = {name, ar: val('ar'), cat: c, catAr: val('catAr'), price: Number(raw.replace(',', '.'))};
+  if (p) Object.assign(p, data); else products.push({id: uid(), ...data});
+  products.forEach(x => { if (x.cat === c) x.catAr = data.catAr; });              // arabischer Name gilt für die ganze Kategorie
+  if (save('products', products)) toast('Product saved', 'تم حفظ المنتج');
   closeModal(); render();
 });
+// Bekannte Kategorie gewählt: arabischen Namen übernehmen.
+document.addEventListener('input', e => { if (e.target.name === 'cat' && cats().includes(e.target.value.trim())) $('pform').elements.catAr.value = catAr(e.target.value.trim()); });
 $('settings').addEventListener('change', e => {
   const k = e.target.dataset.set; let v = e.target.value;
   if (k === 'width' || k === 'dayCut') v = +v;
   if (k === 'cut') v = v === 'true';
   if (k === 'tables') v = Math.min(99, Math.max(1, Math.round(+v) || 1));
   if (k === 'shop') v = v.trim();
-  settings[k] = v; if (save('settings', settings)) toast('Gespeichert'); render();
+  settings[k] = v; if (save('settings', settings)) toast('Saved', 'تم الحفظ'); render();
 });
 $('file').addEventListener('change', async e => {
   const f = e.target.files[0]; e.target.value = ''; if (!f) return;
   let d; try { d = JSON.parse(await f.text()); } catch (_) {}
-  if (!validBackup(d)) return toast('Diese Datei ist keine gültige Sicherung.', true);
-  ask('Sicherung einspielen?', `Die Datei enthält ${d.orders.length} Bestellungen und ${d.products.length} Produkte. Sie ersetzt alle Daten auf diesem Gerät (${orders.length} Bestellungen).`, 'Ersetzen', () => {
+  if (!validBackup(d)) return toast('This file is not a valid backup.', 'هذا الملف ليس نسخة احتياطية صالحة.', true);
+  ask(['Restore this backup?', 'استعادة هذه النسخة؟'], [`The file contains ${d.orders.length} orders and ${d.products.length} products. It replaces all data on this device (${orders.length} orders).`, `يحتوي الملف على طلبات: ${d.orders.length}، ومنتجات: ${d.products.length}. سيستبدل كل البيانات على هذا الجهاز.`], 'Replace', () => {
     const ok = save('orders', d.orders) && save('products', d.products) && save('settings', d.settings) && save('nextNo', Math.max(nextNo, +d.nextNo || 1)) && save('cart', emptyCart());
-    loadAll(); render(); toast(ok ? 'Sicherung eingespielt' : 'Einspielen unvollständig', !ok);
+    loadAll(); render(); ok ? toast('Backup restored', 'تمت الاستعادة') : toast('Restore incomplete', 'الاستعادة غير مكتملة', true);
   });
 });
 // Zweiter offener Tab: Änderungen übernehmen, damit keine Bestellung überschrieben wird.
 window.addEventListener('storage', e => { if (!e.key || e.key.startsWith(PRE)) { loadAll(); render(); } });
 function tick() { const n = Date.now(); $('clock').textContent = fDate(n) + '  ' + fTime(n); }
 
+document.querySelectorAll('[data-t]').forEach(e => { e.innerHTML = bi(e.dataset.t); });
 loadAll(); tick(); setInterval(tick, 5000); render(); save('nextNo', nextNo);
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 </script>
